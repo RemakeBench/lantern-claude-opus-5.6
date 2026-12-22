@@ -1,0 +1,774 @@
+[
+ {
+  "at": "14:05:24",
+  "line": "wait 500",
+  "beat": "title",
+  "time": 1.3501,
+  "shots": [
+   "work/stranger3/001.jpg"
+  ]
+ },
+ {
+  "at": "14:05:26",
+  "line": "wait 300",
+  "beat": "title",
+  "time": 3.8667,
+  "shots": [
+   "work/stranger3/002.jpg"
+  ]
+ },
+ {
+  "at": "14:05:30",
+  "line": "click 149 623; wait 500",
+  "beat": "title",
+  "time": 7.9165,
+  "shots": [
+   "work/stranger3/003.jpg"
+  ]
+ },
+ {
+  "at": "14:05:38",
+  "line": "click 131 623; wait 500; click 131 526; wait 1500; shot; wait 2500",
+  "beat": "dock",
+  "time": 15.2829,
+  "shots": [
+   "work/stranger3/004.jpg",
+   "work/stranger3/005.jpg"
+  ]
+ },
+ {
+  "at": "14:05:49",
+  "line": "wait 3000; shot; wait 3000",
+  "beat": "dock",
+  "time": 21.5993,
+  "shots": [
+   "work/stranger3/006.jpg",
+   "work/stranger3/007.jpg"
+  ]
+ },
+ {
+  "at": "14:05:57",
+  "line": "mouse 60 0 400; wait 800; shot; tap q; wait 800",
+  "beat": "dock",
+  "time": 24.216,
+  "shots": [
+   "work/stranger3/008.jpg",
+   "work/stranger3/009.jpg"
+  ]
+ },
+ {
+  "at": "14:06:05",
+  "line": "mouse 40 0 300; hold q 300; wait 1200; shot; wait 1500",
+  "beat": "dock",
+  "time": 28.0492,
+  "shots": [
+   "work/stranger3/010.jpg",
+   "work/stranger3/011.jpg"
+  ]
+ },
+ {
+  "at": "14:06:14",
+  "line": "hold a 800; hold space 600; wait 2000; shot; wait 2000",
+  "beat": "dock",
+  "time": 33.9156,
+  "shots": [
+   "work/stranger3/012.jpg",
+   "work/stranger3/013.jpg"
+  ]
+ },
+ {
+  "at": "14:06:26",
+  "line": "hold a space 800; wait 2000; shot; wait 2000; shot; wait 1500",
+  "beat": "dock",
+  "time": 40.582,
+  "shots": [
+   "work/stranger3/014.jpg",
+   "work/stranger3/015.jpg",
+   "work/stranger3/016.jpg"
+  ]
+ },
+ {
+  "at": "14:06:36",
+  "line": "hold a 1000; wait 2000; shot; wait 1500",
+  "beat": "dock",
+  "time": 45.4319,
+  "shots": [
+   "work/stranger3/017.jpg",
+   "work/stranger3/018.jpg"
+  ]
+ },
+ {
+  "at": "14:06:46",
+  "line": "wait 2000; shot; wait 1500; shot; wait 1000",
+  "beat": "dock",
+  "time": 50.3316,
+  "shots": [
+   "work/stranger3/019.jpg",
+   "work/stranger3/020.jpg",
+   "work/stranger3/021.jpg"
+  ]
+ },
+ {
+  "at": "14:06:55",
+  "line": "hold a space 700; wait 1500; shot; wait 1500; shot; wait 1000",
+  "beat": "dock",
+  "time": 55.398,
+  "shots": [
+   "work/stranger3/022.jpg",
+   "work/stranger3/023.jpg",
+   "work/stranger3/024.jpg"
+  ]
+ },
+ {
+  "at": "14:07:03",
+  "line": "mouse 0 -30 300; wait 1000; shot; wait 1500",
+  "beat": "dock",
+  "time": 58.6812,
+  "shots": [
+   "work/stranger3/025.jpg",
+   "work/stranger3/026.jpg"
+  ]
+ },
+ {
+  "at": "14:07:14",
+  "line": "mouse 15 80 500; hold w 1200; wait 1500; shot; hold a 200; wait 2000",
+  "beat": "dock",
+  "time": 64.6976,
+  "shots": [
+   "work/stranger3/027.jpg",
+   "work/stranger3/028.jpg"
+  ]
+ },
+ {
+  "at": "14:07:31",
+  "line": "hold w 1800; hold a 200; wait 4000; shot; wait 4000; shot; wait 3000",
+  "beat": "dock",
+  "time": 78.1971,
+  "shots": [
+   "work/stranger3/029.jpg",
+   "work/stranger3/030.jpg",
+   "work/stranger3/031.jpg"
+  ]
+ },
+ {
+  "at": "14:07:46",
+  "line": "hold space 250; wait 4000; shot; wait 4000; shot; wait 2000",
+  "beat": "dock",
+  "time": 89.0133,
+  "shots": [
+   "work/stranger3/032.jpg",
+   "work/stranger3/033.jpg",
+   "work/stranger3/034.jpg"
+  ]
+ },
+ {
+  "at": "14:07:58",
+  "line": "hold s 1000; hold c 100; wait 2500; shot; hold s 600; wait 3000",
+  "beat": "dock",
+  "time": 96.5131,
+  "shots": [
+   "work/stranger3/035.jpg",
+   "work/stranger3/036.jpg"
+  ]
+ },
+ {
+  "at": "14:08:14",
+  "line": "hold space 60; wait 6000; shot; wait 3000; hold s 400; wait 500",
+  "beat": "dock",
+  "time": 106.7627,
+  "shots": [
+   "work/stranger3/037.jpg",
+   "work/stranger3/038.jpg"
+  ]
+ },
+ {
+  "at": "14:08:36",
+  "line": "wait 7000; shot; wait 5000; shot; wait 3000; shot; wait 3000",
+  "beat": "dock",
+  "time": 125.1453,
+  "shots": [
+   "work/stranger3/039.jpg",
+   "work/stranger3/040.jpg",
+   "work/stranger3/041.jpg",
+   "work/stranger3/042.jpg"
+  ]
+ },
+ {
+  "at": "14:08:53",
+  "line": "wait 3000; shot; wait 3000; shot; wait 3000",
+  "beat": "corridor",
+  "time": 133.9283,
+  "shots": [
+   "work/stranger3/043.jpg",
+   "work/stranger3/044.jpg",
+   "work/stranger3/045.jpg"
+  ]
+ },
+ {
+  "at": "14:09:01",
+  "line": "mouse 400 0 500; wait 200; shot; mouse 400 0 500; wait 200; shot; mouse 400 0 500; wait 200",
+  "beat": "corridor",
+  "time": 137.3449,
+  "shots": [
+   "work/stranger3/046.jpg",
+   "work/stranger3/047.jpg",
+   "work/stranger3/048.jpg"
+  ]
+ },
+ {
+  "at": "14:09:12",
+  "line": "mouse 350 0 500; wait 200; shot; press; wait 500; release; mouse 600 0 500; wait 300; shot; mouse 0 -500 500; wait 300",
+  "beat": "corridor",
+  "time": 141.478,
+  "shots": [
+   "work/stranger3/049.jpg",
+   "work/stranger3/050.jpg",
+   "work/stranger3/051.jpg"
+  ]
+ },
+ {
+  "at": "14:09:24",
+  "line": "mouse 950 500 800; wait 300; shot; hold w 1000; wait 1500",
+  "beat": "corridor",
+  "time": 145.8945,
+  "shots": [
+   "work/stranger3/052.jpg",
+   "work/stranger3/053.jpg"
+  ]
+ },
+ {
+  "at": "14:09:35",
+  "line": "mouse -40 -230 400; hold w 800; wait 1500; shot; wait 2000",
+  "beat": "corridor",
+  "time": 151.2943,
+  "shots": [
+   "work/stranger3/054.jpg",
+   "work/stranger3/055.jpg"
+  ]
+ },
+ {
+  "at": "14:09:45",
+  "line": "hold a 400; hold w 1000; wait 2500; shot; wait 2500",
+  "beat": "corridor",
+  "time": 157.9607,
+  "shots": [
+   "work/stranger3/056.jpg",
+   "work/stranger3/057.jpg"
+  ]
+ },
+ {
+  "at": "14:09:57",
+  "line": "mouse 50 100 400; hold w 900; wait 3000; shot; wait 3000",
+  "beat": "bay",
+  "time": 165.8771,
+  "shots": [
+   "work/stranger3/058.jpg",
+   "work/stranger3/059.jpg"
+  ]
+ },
+ {
+  "at": "14:10:06",
+  "line": "tap f; wait 300; hold s 500; mouse 500 0 500; wait 500; shot; mouse 400 0 500; wait 500",
+  "beat": "bay",
+  "time": 169.4602,
+  "shots": [
+   "work/stranger3/060.jpg",
+   "work/stranger3/061.jpg"
+  ]
+ },
+ {
+  "at": "14:10:21",
+  "line": "mouse 350 0 500; wait 300; shot; hold w 500; wait 1200",
+  "beat": "bay",
+  "time": 172.9098,
+  "shots": [
+   "work/stranger3/062.jpg",
+   "work/stranger3/063.jpg"
+  ]
+ },
+ {
+  "at": "14:10:31",
+  "line": "mouse 130 -150 400; hold w 500; wait 1200; shot; wait 1000",
+  "beat": "bay",
+  "time": 176.6431,
+  "shots": [
+   "work/stranger3/064.jpg",
+   "work/stranger3/065.jpg"
+  ]
+ },
+ {
+  "at": "14:10:38",
+  "line": "hold s 500; mouse -650 -150 500; wait 500; shot; wait 500",
+  "beat": "bay",
+  "time": 179.2597,
+  "shots": [
+   "work/stranger3/066.jpg",
+   "work/stranger3/067.jpg"
+  ]
+ },
+ {
+  "at": "14:10:45",
+  "line": "mouse 0 -350 400; wait 500; shot; mouse -350 0 400; wait 500",
+  "beat": "bay",
+  "time": 181.9595,
+  "shots": [
+   "work/stranger3/068.jpg",
+   "work/stranger3/069.jpg"
+  ]
+ },
+ {
+  "at": "14:10:55",
+  "line": "mouse -110 230 400; wait 300; shot; hold w 500; wait 1500; hold s 400; wait 500",
+  "beat": "bay",
+  "time": 186.0927,
+  "shots": [
+   "work/stranger3/070.jpg",
+   "work/stranger3/071.jpg"
+  ]
+ },
+ {
+  "at": "14:11:04",
+  "line": "mouse 150 80 300; hold w 300; wait 1500; shot; mouse 300 0 300; wait 500",
+  "beat": "bay",
+  "time": 189.6093,
+  "shots": [
+   "work/stranger3/072.jpg",
+   "work/stranger3/073.jpg"
+  ]
+ },
+ {
+  "at": "14:11:11",
+  "line": "mouse -115 175 300; wait 300; shot; click; wait 800",
+  "beat": "bay",
+  "time": 191.5259,
+  "shots": [
+   "work/stranger3/074.jpg",
+   "work/stranger3/075.jpg"
+  ]
+ },
+ {
+  "at": "14:11:17",
+  "line": "mouse -10 105 300; wait 300; shot; click; wait 800",
+  "beat": "bay",
+  "time": 193.4425,
+  "shots": [
+   "work/stranger3/076.jpg",
+   "work/stranger3/077.jpg"
+  ]
+ },
+ {
+  "at": "14:11:24",
+  "line": "hold d 350; mouse 270 150 300; wait 300; shot; wait 1000",
+  "beat": "bay",
+  "time": 195.8257,
+  "shots": [
+   "work/stranger3/078.jpg",
+   "work/stranger3/079.jpg"
+  ]
+ },
+ {
+  "at": "14:11:32",
+  "line": "hold c 550; hold s 150; wait 1000; shot; wait 1000",
+  "beat": "bay",
+  "time": 198.7756,
+  "shots": [
+   "work/stranger3/080.jpg",
+   "work/stranger3/081.jpg"
+  ]
+ },
+ {
+  "at": "14:11:38",
+  "line": "mouse 60 -260 300; wait 300; shot; wait 800",
+  "beat": "bay",
+  "time": 200.6088,
+  "shots": [
+   "work/stranger3/082.jpg",
+   "work/stranger3/083.jpg"
+  ]
+ },
+ {
+  "at": "14:11:44",
+  "line": "hold space 300; mouse 0 -250 300; wait 400; shot; wait 800",
+  "beat": "bay",
+  "time": 202.842,
+  "shots": [
+   "work/stranger3/084.jpg",
+   "work/stranger3/085.jpg"
+  ]
+ },
+ {
+  "at": "14:11:51",
+  "line": "mouse -230 -60 300; wait 200; shot; click; wait 500; shot",
+  "beat": "bay",
+  "time": 204.392,
+  "shots": [
+   "work/stranger3/086.jpg",
+   "work/stranger3/087.jpg",
+   "work/stranger3/088.jpg"
+  ]
+ },
+ {
+  "at": "14:11:58",
+  "line": "mouse -115 25 200; wait 100; shot; click; wait 700; shot; wait 300",
+  "beat": "bay",
+  "time": 206.1919,
+  "shots": [
+   "work/stranger3/089.jpg",
+   "work/stranger3/090.jpg",
+   "work/stranger3/091.jpg"
+  ]
+ },
+ {
+  "at": "14:12:05",
+  "line": "hold s 200; mouse 230 -40 200; wait 100; shot; click; wait 600; shot; wait 300",
+  "beat": "bay",
+  "time": 208.1085,
+  "shots": [
+   "work/stranger3/092.jpg",
+   "work/stranger3/093.jpg",
+   "work/stranger3/094.jpg"
+  ]
+ },
+ {
+  "at": "14:12:16",
+  "line": "mouse -300 70 300; wait 100; shot; press; wait 300; mouse 0 -150 600; wait 200; shot; mouse 200 0 700; wait 300",
+  "beat": "bay",
+  "time": 211.9583,
+  "shots": [
+   "work/stranger3/095.jpg",
+   "work/stranger3/096.jpg",
+   "work/stranger3/097.jpg"
+  ]
+ },
+ {
+  "at": "14:12:25",
+  "line": "mouse 0 -120 400; wait 200; shot; mouse 150 0 500; wait 100; shot; mouse 150 0 500; wait 300",
+  "beat": "bay",
+  "time": 221.4413,
+  "shots": [
+   "work/stranger3/098.jpg",
+   "work/stranger3/099.jpg",
+   "work/stranger3/100.jpg"
+  ]
+ },
+ {
+  "at": "14:12:35",
+  "line": "mouse 100 0 300; wait 500; shot; release; wait 1500; shot; wait 2000",
+  "beat": "bay",
+  "time": 231.1742,
+  "shots": [
+   "work/stranger3/101.jpg",
+   "work/stranger3/102.jpg",
+   "work/stranger3/103.jpg"
+  ]
+ },
+ {
+  "at": "14:12:48",
+  "line": "wait 3000; shot; wait 4000",
+  "beat": "seam",
+  "time": 238.4074,
+  "shots": [
+   "work/stranger3/104.jpg",
+   "work/stranger3/105.jpg"
+  ]
+ },
+ {
+  "at": "14:12:57",
+  "line": "mouse -480 120 500; wait 300; shot; hold w 700; wait 1500",
+  "beat": "seam",
+  "time": 242.0571,
+  "shots": [
+   "work/stranger3/106.jpg",
+   "work/stranger3/107.jpg"
+  ]
+ },
+ {
+  "at": "14:13:05",
+  "line": "mouse -330 -100 300; wait 500; shot; wait 1500",
+  "beat": "seam",
+  "time": 244.8071,
+  "shots": [
+   "work/stranger3/108.jpg",
+   "work/stranger3/109.jpg"
+  ]
+ },
+ {
+  "at": "14:13:14",
+  "line": "press; wait 800; shot; mouse -550 0 500; wait 500; shot; release; hold s 100; wait 300",
+  "beat": "seam",
+  "time": 247.7902,
+  "shots": [
+   "work/stranger3/110.jpg",
+   "work/stranger3/111.jpg",
+   "work/stranger3/112.jpg"
+  ]
+ },
+ {
+  "at": "14:13:21",
+  "line": "mouse -380 -30 400; hold s 200; wait 700; shot; wait 1000",
+  "beat": "seam",
+  "time": 250.6235,
+  "shots": [
+   "work/stranger3/113.jpg",
+   "work/stranger3/114.jpg"
+  ]
+ },
+ {
+  "at": "14:13:29",
+  "line": "mouse 20 -40 200; hold w 500; wait 1200; shot; hold s 400; mouse 100 -30 200; wait 300",
+  "beat": "seam",
+  "time": 253.94,
+  "shots": [
+   "work/stranger3/115.jpg",
+   "work/stranger3/116.jpg"
+  ]
+ },
+ {
+  "at": "14:13:38",
+  "line": "hold s 200; mouse 780 60 500; wait 500; shot; hold w 300; wait 1200",
+  "beat": "seam",
+  "time": 257.2399,
+  "shots": [
+   "work/stranger3/117.jpg",
+   "work/stranger3/118.jpg"
+  ]
+ },
+ {
+  "at": "14:13:46",
+  "line": "hold s 250; mouse 500 -20 400; wait 600; shot; press; wait 500; shot",
+  "beat": "seam",
+  "time": 259.5731,
+  "shots": [
+   "work/stranger3/119.jpg",
+   "work/stranger3/120.jpg",
+   "work/stranger3/121.jpg"
+  ]
+ },
+ {
+  "at": "14:13:55",
+  "line": "circle 1.5 70 -1; wait 200; shot; circle 1.5 70 -1; wait 200; shot",
+  "beat": "seam",
+  "time": 268.0063,
+  "shots": [
+   "work/stranger3/122.jpg",
+   "work/stranger3/123.jpg",
+   "work/stranger3/124.jpg"
+  ]
+ },
+ {
+  "at": "14:14:04",
+  "line": "release; wait 1000; shot; wait 1500; shot; wait 2000",
+  "beat": "seam",
+  "time": 277.5726,
+  "shots": [
+   "work/stranger3/125.jpg",
+   "work/stranger3/126.jpg",
+   "work/stranger3/127.jpg"
+  ]
+ },
+ {
+  "at": "14:14:16",
+  "line": "mouse -40 60 300; hold w 800; wait 2000; shot; wait 2000",
+  "beat": "greenhouse",
+  "time": 283.1725,
+  "shots": [
+   "work/stranger3/128.jpg",
+   "work/stranger3/129.jpg"
+  ]
+ },
+ {
+  "at": "14:14:27",
+  "line": "mouse -50 80 300; hold s 200; wait 2500; shot; wait 2500",
+  "beat": "greenhouse",
+  "time": 289.1556,
+  "shots": [
+   "work/stranger3/130.jpg",
+   "work/stranger3/131.jpg"
+  ]
+ },
+ {
+  "at": "14:14:38",
+  "line": "hold s 400; mouse -500 200 500; wait 500; shot; wait 3000",
+  "beat": "greenhouse",
+  "time": 294.1553,
+  "shots": [
+   "work/stranger3/132.jpg",
+   "work/stranger3/133.jpg"
+  ]
+ },
+ {
+  "at": "14:14:50",
+  "line": "mouse 180 130 400; wait 2500; shot; wait 3000",
+  "beat": "greenhouse",
+  "time": 300.5883,
+  "shots": [
+   "work/stranger3/134.jpg",
+   "work/stranger3/135.jpg"
+  ]
+ },
+ {
+  "at": "14:14:59",
+  "line": "mouse 1500 -80 900; wait 500; shot; wait 1000",
+  "beat": "greenhouse",
+  "time": 303.9048,
+  "shots": [
+   "work/stranger3/136.jpg",
+   "work/stranger3/137.jpg"
+  ]
+ },
+ {
+  "at": "14:15:13",
+  "line": "mouse 450 250 500; wait 400; shot; mouse 600 0 500; wait 400; shot; mouse 500 -100 500; wait 400",
+  "beat": "greenhouse",
+  "time": 308.038,
+  "shots": [
+   "work/stranger3/138.jpg",
+   "work/stranger3/139.jpg",
+   "work/stranger3/140.jpg"
+  ]
+ },
+ {
+  "at": "14:15:26",
+  "line": "mouse 235 130 400; wait 200; shot; hold w 800; wait 2500; shot; wait 1500",
+  "beat": "greenhouse",
+  "time": 314.0545,
+  "shots": [
+   "work/stranger3/141.jpg",
+   "work/stranger3/142.jpg",
+   "work/stranger3/143.jpg"
+  ]
+ },
+ {
+  "at": "14:15:36",
+  "line": "mouse 50 40 300; hold w 400; wait 2500; shot; hold s 300; wait 1500",
+  "beat": "cupola",
+  "time": 319.5709,
+  "shots": [
+   "work/stranger3/144.jpg",
+   "work/stranger3/145.jpg"
+  ]
+ },
+ {
+  "at": "14:15:52",
+  "line": "wait 4000; shot; mouse 40 260 400; wait 500; shot; wait 5000",
+  "beat": "cupola",
+  "time": 330.0705,
+  "shots": [
+   "work/stranger3/146.jpg",
+   "work/stranger3/147.jpg",
+   "work/stranger3/148.jpg"
+  ]
+ },
+ {
+  "at": "14:16:01",
+  "line": "hold s 300; mouse 340 0 400; wait 800; shot; wait 1500",
+  "beat": "cupola",
+  "time": 333.6202,
+  "shots": [
+   "work/stranger3/149.jpg",
+   "work/stranger3/150.jpg"
+  ]
+ },
+ {
+  "at": "14:16:10",
+  "line": "mouse 5 130 250; wait 200; shot; click; wait 600; shot; wait 2000",
+  "beat": "cupola",
+  "time": 337.2867,
+  "shots": [
+   "work/stranger3/151.jpg",
+   "work/stranger3/152.jpg",
+   "work/stranger3/153.jpg"
+  ]
+ },
+ {
+  "at": "14:16:24",
+  "line": "mouse -70 -40 250; wait 200; shot; click; wait 800; shot; wait 2500; shot; wait 3000",
+  "beat": "choice",
+  "time": 345.0528,
+  "shots": [
+   "work/stranger3/154.jpg",
+   "work/stranger3/155.jpg",
+   "work/stranger3/156.jpg",
+   "work/stranger3/157.jpg"
+  ]
+ },
+ {
+  "at": "14:16:35",
+  "line": "mouse 105 160 300; hold w 600; wait 900; shot; hold s 300; wait 500",
+  "beat": "choice",
+  "time": 348.1193,
+  "shots": [
+   "work/stranger3/158.jpg",
+   "work/stranger3/159.jpg"
+  ]
+ },
+ {
+  "at": "14:16:45",
+  "line": "click; wait 700; shot; wait 2500; shot; wait 2500",
+  "beat": "choice",
+  "time": 354.3524,
+  "shots": [
+   "work/stranger3/160.jpg",
+   "work/stranger3/161.jpg",
+   "work/stranger3/162.jpg"
+  ]
+ },
+ {
+  "at": "14:16:59",
+  "line": "hold s 700; wait 1200; shot; tap tab; wait 1500; shot; wait 1000",
+  "beat": "choice",
+  "time": 358.9189,
+  "shots": [
+   "work/stranger3/163.jpg",
+   "work/stranger3/164.jpg",
+   "work/stranger3/165.jpg"
+  ]
+ },
+ {
+  "at": "14:17:08",
+  "line": "mouse -200 0 400; wait 500; shot; press; wait 600; shot; wait 1500; shot",
+  "beat": "choice",
+  "time": 362.6021,
+  "shots": [
+   "work/stranger3/166.jpg",
+   "work/stranger3/167.jpg",
+   "work/stranger3/168.jpg",
+   "work/stranger3/169.jpg"
+  ]
+ },
+ {
+  "at": "14:17:23",
+  "line": "release; wait 3000; shot; wait 3000; shot; wait 3000",
+  "beat": "end_deorbit",
+  "time": 377.6516,
+  "shots": [
+   "work/stranger3/170.jpg",
+   "work/stranger3/171.jpg",
+   "work/stranger3/172.jpg"
+  ]
+ },
+ {
+  "at": "14:17:46",
+  "line": "wait 4000; shot; wait 4000; shot; wait 4000; shot; wait 4000",
+  "beat": "end_deorbit",
+  "time": 401.0006,
+  "shots": [
+   "work/stranger3/173.jpg",
+   "work/stranger3/174.jpg",
+   "work/stranger3/175.jpg",
+   "work/stranger3/176.jpg"
+  ]
+ },
+ {
+  "at": "14:18:15",
+  "line": "wait 5000; shot; wait 5000; shot; wait 5000; shot; wait 5000",
+  "beat": "title",
+  "time": 430.1327,
+  "shots": [
+   "work/stranger3/177.jpg",
+   "work/stranger3/178.jpg",
+   "work/stranger3/179.jpg",
+   "work/stranger3/180.jpg"
+  ]
+ }
+]

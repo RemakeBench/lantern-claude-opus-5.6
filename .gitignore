@@ -1,0 +1,30 @@
+# dependencies and local state
+node_modules/
+.npm/
+.cache/
+.tmp/
+.runs/
+.local*/
+__pycache__/
+*.pyc
+.DS_Store
+
+# build outputs (game/dist is committed on purpose)
+build/
+build-*/
+out/
+tmp/
+*.o
+*.ptx
+
+# large media goes to GitHub Releases
+*.mp4
+!game/higgsfield/**/*.mp4
+!game/public/**/*.mp4
+!game/dist/**/*.mp4
+*.webm
+*.mkv
+
+# operator-only notes
+RELEASE_ASSETS.txt
+STOP

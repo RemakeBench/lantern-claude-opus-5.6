@@ -1,0 +1,104 @@
+# id	asset	wide view	close view	flags   (see cmdSurvey in src/main.cpp)
+ext_truss	ext/truss	o:-60,22,1	o:-50,20,.35,-.2,0,.4	
+ext_core_module	ext/core_module	e:76,-38.65,17.2,58,0,0,28	e:90.75,-14.48,5.81,84,0,0,28	
+ext_power_module	ext/power_module	o:-125,20,.8	o:-120,15,.25,.2,-.5,.1	
+ext_tank	ext/tank	o:-60,25,.9	e:4.69,-5.83,3.14,.53,.11,-.24,28	
+ext_radiator	ext/radiator	o:-50,35,.9	e:2.17,7.25,2.5,0,11,0,28	
+ext_solar_wing	ext/solar_wing	o:-45,40,.9	e:1.53,2.35,2.57,0,5,0,28	
+ext_antenna	ext/antenna	o:-75,12,.8	e:-5.6,-5.2,3.6,-3.3,0,1.6,34	
+ext_thruster_pod	ext/thruster_pod	o:-50,25,.95	e:2.12,-1.22,1.6,0,0,.71,28	
+ext_equipment_boxes	ext/greeble_box	o:-80,40,.75	o:-70,35,.28,.35,0,0	
+ext_ring_segment	ext/ring_segment_b	o:-55,30,.9	e:4.5,5.5,6,.7,4.6,1.4,45	
+ext_ring_segment_inner	ext/ring_segment_inner	o:-60,30,.9	o:-60,30,.35	
+ext_ring_joint	ext/ring_joint	o:-40,20,.8	e:8.1,-1.5,1.05,2.5,0,-.5,28	
+ext_ring_spoke_hub	ext/ring_spoke	o:-50,20,.30	e:5.97,.63,6.59,2.4,0,4.9,28	
+ext_station	ext/station	e:87,-64,33,0,-6,0,36	o:-30,12,.2,.55,0,0	
+mirror_facet	ext/mirror_facet	o:-60,30,.62	o:-60,30,.36	
+mirror_facet_cracked	ext/mirror_facet_cracked	o:-60,30,.72	o:-60,29,.45	
+mirror_backing	ext/mirror_backing	o:-60,-30,.8	o:-60,-25,.22,0,-.16,.3	exp=1.7
+mirror_gimbal	ext/mirror_gimbal	o:-50,38,.42,0,0,.65	o:-80,10,.3,0,0,-.63	
+mirror_receiver	ext/mirror_receiver	o:-50,-10,.8	o:-50,5,.4,0,-.3,.11	
+mirror_assembled	ext/mirror	o:-90,60,.8	o:-60,60,.25,.2,0,.2	
+dock_port	ext/dock_port	o:-25,12,.75	o:-15,10,.35,.4,0,.2	
+dock_latch	ext/dock_latch	o:-50,28,.7	o:-40,24,.42,0,0,.1	
+dock_target	ext/dock_target	o:-30,20,.85	o:-20,15,.5	
+dock_light	ext/dock_light	o:-30,20,.85	o:-24,14,.5	
+tug_exterior	ext/tug	o:-40,18,.75	o:125,14,.62,.1,0,.05	
+tug_plumes	ext/tug_firing	o:-52,14,.56,.15,-.1,.05	o:-38,14,.52,-.50,0,.04	dark exp=3.6
+tug_rcs_pod	ext/tug_rcs	o:-50,20,.50,.09,.53,.20	o:40,18,.50,.09,.53,.20	
+tug_engine	ext/tug_engine	o:-140,15,.85	o:-165,8,.5	
+tug_ring	ext/tug_ring	o:-30,12,.85	e:0,0,0,3.1,0,-.75,53	
+cockpit_canopy	cockpit/canopy	e:-.5,0,.1,1,0,-.1,62	e:.30,.02,-.05,.98,.74,.10,48	
+cockpit_shell	cockpit/shell	e:0,0,-.1,-1,-.3,-.45,85	e:.1,.25,-.25,-.78,-.55,-.65,52	exp=5
+cockpit_dash	cockpit/dash	e:-.05,0,.05,1,0,-.42,55	e:.25,-.05,-.20,.72,-.20,-.46,34	
+cockpit_crt	cockpit/crt	o:180,28,.85	o:165,22,.42,0,0,.1	
+cockpit_stick	cockpit/stick	o:-150,20,.85	o:150,30,.46,0,0,.6	
+cockpit_side_console	cockpit/side_console	o:-120,35,.8	e:.05,.25,.05,.03,.74,-.47,46	
+cockpit_overhead	cockpit/overhead	e:-.05,0,-.1,.6,0,.14,62	e:.05,-.1,0,.62,-.38,.14,40	
+cockpit_lower	cockpit/lower	o:-155,30,.8	o:-172,24,.42,.0,-.35,.35	
+cockpit_switches	cockpit/switches	o:-90,50,.8	o:-90,45,.35,.2,0,0	
+cockpit_full	cockpit/full	e:0,0,0,1,0,-.262,53	e:.12,.05,-.10,.62,.36,-.38,46	
+corridor_hatch_frame	corridor/hatch_frame	o:0,10,.8	o:25,45,.28,0,-.12,-.5	
+corridor_hatch_door	corridor/hatch_door	o:-60,15,.85	o:-60,15,.4,0,0,0	
+corridor_wall_panels	corridor/wall_panels	e:.3,0,1.3,4,-1,1.1,60	e:5.9,.05,1.32,7.2,-1.05,1.42,48	own exp=2.4
+corridor_insulation	corridor/insulation	o:-80,8,.62,-.05,0,0	o:-70,10,.28,-.3,0,.1	
+corridor_porthole	corridor/porthole	o:-90,10,.85	o:-70,10,.4,.4,0,.1	
+corridor_ceiling_tray	corridor/ceiling_tray	o:-60,-30,.75	o:-60,-30,.3,.1,0,0	exp=2.2
+corridor_floor	corridor/floor	o:-60,40,.3,-.02,0,.3	o:-60,40,.16,-.52,-.13,.35	
+corridor_handrail	corridor/handrail	o:-60,25,.85	o:-60,20,.35,-.6,0,0	
+corridor_equipment	corridor/equipment	o:-90,12,.8	o:-100,8,.15,.03,.3,.52	
+corridor_floaters	corridor/floaters	o:-60,35,.78	o:-75,10,.35,.73,0,.07	
+corridor_full	corridor/full	e:.2,0,1.25,9,0,1.1,53	e:3,.2,1.3,4.4,-1,1.1,50	own exp=1.7
+avionics_rack	avionics/rack	o:-90,8,1.2	o:-70,10,.3,.09,-1.53,.02	exp=1.6
+avionics_boxes	avionics/boxes	o:-90,15,.78	o:-86,8,.32,.27,-.59,0	exp=1.5
+avionics_recorder	avionics/recorder	o:-120,20,.85	o:-105,12,.42,.1,-.8,.1	
+avionics_recorder_slot	avionics/recorder_slot_pulled	o:-60,18,.7,0,-.3,0	o:-110,35,.55,0,-.3,0	exp=1.4
+avionics_emergency_strip	avionics/emergency_strip	o:-60,25,.85	o:-60,25,.42,.27,.7,0	
+avionics_structure	avionics/structure_lit	e:.3,0,1.3,6,0,1.1,60	e:3,-.3,1.25,4.35,1.12,1,50	own
+avionics_hatch	avionics/look_worklight	e:5,0,1.3,6,0,1.1,60	e:5,0,1.38,6,0,1.32,44	own
+avionics_hatch_open	avionics/hatch_open	e:-.72,-.02,1.28,1,.1,1.05,54	e:1.67,1.94,1.26,.62,.25,1.05,44	exp=1.6
+avionics_full	avionics/look_worklight	e:.15,.12,1.42,2.2,-.18,1.2,53	e:1.6,.25,1.35,2.7,-.6,1.2,48	own
+greenhouse_rack	greenhouse/rack	o:-60,20,.8	o:-60,20,.24,-.25,-.2,-.25	
+greenhouse_tray	greenhouse/tray	o:-60,30,.8	o:-28,24,.30,.8,-.3,0	
+greenhouse_grow_light	greenhouse/grow_light	o:-60,-25,.85	o:-60,30,.4,.4,0,0	
+greenhouse_nursery	greenhouse/nursery	o:-60,30,.85	o:-60,34,.27,-.25,-.45,0	
+greenhouse_shell	greenhouse/shell	e:.4,0,1.4,10,0,1.3,65	e:3.0,.5,1.45,5.0,-1.5,1.1,62	exp=2.4
+greenhouse_robot_rail	greenhouse/robot_rail	o:-60,40,.75	o:-60,40,.12,.1,0,0	
+greenhouse_plumbing	greenhouse/plumbing	o:-60,20,.8	o:-70,15,.35,.3,0,0	
+greenhouse_props	greenhouse/props	o:-78,12,.75	o:-80,12,.27,-.62,0,0	
+greenhouse_harvest_shelf	greenhouse/harvest_shelf	o:-60,25,.8	o:-60,30,.4,.3,0,0	
+greenhouse_fan	greenhouse/fan	o:-50,20,.85	o:-40,20,.45	
+greenhouse_robot_dock	greenhouse/robot_dock	o:165,32,.7	o:165,32,.4,.4,.2,.3	
+greenhouse_droplets	greenhouse/droplets	o:-80,12,.4	o:-80,12,.17,0,0,.45	
+greenhouse_full	greenhouse/full	e:.3,0,1.3,9,0,1.1,53	e:3.2,0,1.3,4.6,1.4,1.1,50	own
+cupola	cupola/full	o:180,5,.75	e:-1.25,.1,.12,.4,-.15,-.25,58	
+cupola_pane_frame	cupola/pane_frame	o:-60,30,.85	o:-60,45,.32,.1,-.75,0	
+cupola_shutter	cupola/shutter	o:-70,38,.62	o:-66,40,.26,-.36,0,.1	
+plant_lettuce	plants/lettuce	o:-60,34,.66,.10,-.25,-.2	o:-60,30,.25,.70,-.53,.1	grow
+plant_red_lettuce	plants/red_lettuce	o:-60,34,.66,.10,-.25,-.2	o:-60,26,.25,-.69,-.54,.1	grow
+plant_chard	plants/chard	o:-60,22,.64,.05,-.15,0	o:-60,18,.34,-.67,-.52,.1	grow
+plant_basil	plants/basil	o:-60,22,.66,.08,-.20,-.15	o:-60,20,.42,.62,-.50,-.12	grow
+plant_herb	plants/herb	o:-60,22,.64,.05,-.15,-.15	o:-60,18,.32,0,-.50,0	grow
+plant_strawberry	plants/strawberry	o:-60,26,.64,.08,-.20,-.2	o:-60,20,.30,.66,-.50,-.1	grow
+plant_pepper	plants/pepper	o:-60,18,.66,.08,-.20,-.1	o:-60,14,.36,0,-.55,.1	grow
+plant_tomato	plants/tomato	o:-60,14,.62,.05,-.10,0	o:-60,12,.38,0,-.48,0	grow
+plant_vine	plants/vine	o:-90,8,.52	o:-70,10,.32,-.42,0,.24	grow
+plant_leaf_closeups	plants/leaf_closeups	o:-90,28,.63	o:-90,28,.30,-.45,0,-.35	grow
+robot_track_unit	robot/track_unit	o:-50,20,.85	o:50,35,.35,.42,.2,0	
+robot_body	robot/body	o:-40,25,.85	o:65,22,.42,.06,.5,.15	
+robot_head	robot/head	o:-25,10,.85	o:200,18,.5,0,0,.2	
+robot_arm	robot/arm	o:-60,15,.8,0,0,.3	o:75,18,.32,-.5,0,.23	
+robot_gripper	robot/gripper	o:-50,25,.85	o:45,15,.5,.42,.13,0	
+robot_full	robot/pose_tend_look	o:170,16,.85	e:-1.45,-.17,1.20,-.05,.05,.40,24	
+suit_glove_grip	suit/glove_grip	e:-.22,.13,.15,-.02,.005,.005,32	o:-120,35,.45	
+suit_glove_open	suit/glove_open	e:.10,.30,.10,0,0,0,32	o:-60,30,.45	
+suit_wrist_ring	suit/wrist_ring	o:-50,25,.85	o:-40,25,.4,.3,0,.2	
+suit_sleeve	suit/sleeve	o:-90,25,.85	o:-60,30,.5	
+suit_arm_left	suit/arm_left	o:-150,35,.8	e:-.379,.147,.165,-.28,.09,-.08,28	
+tablet_body	tablet/body	o:-90,60,.8	o:-60,45,.4,.5,-.3,0	
+tablet_in_hands	tablet/in_hands	e:.02,-.136,.427,.02,-.03,0,45	e:.06,-.17,.20,.10,-.045,.005,40	
+tablet_screen_decision	tablet/screen_decision	o:-90,85,.72	o:-90,80,.4,.4,-.3,0	
+tablet_screen_cancelled	tablet/screen_cancelled	o:-90,85,.72	o:-90,80,.4,-.3,.2,0	
+earth_day_cyclone	earth/day	e:0,0,0,.55,.75,-.75,50	e:0,0,0,.33,.42,-.40,14	
+earth_night	earth/night	e:0,0,0,.3,1,-.36,45	e:0,0,0,.45,.6,-.55,20	
+earth_sunrise	earth/sunrise	e:0,0,0,1,.1,-.3,40	e:0,0,0,1,.1,-.345,10	

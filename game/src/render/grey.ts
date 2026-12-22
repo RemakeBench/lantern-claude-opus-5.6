@@ -1,0 +1,7 @@
+// Greybox helpers: plain materials and shapes that real assets replace later.
+import * as THREE from 'three/webgpu';
+export const mat = (c: number, rough = .75, metal = 0, em = 0) => { const m = new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: metal }); if (em) { m.emissive.set(c); m.emissiveIntensity = em; } return m; };
+export const G = { hull: mat(0xb9b6aa), dark: mat(0x3a3d3f), green: mat(0x7f9a85), deck: mat(0x55595c, .6, .3), orange: mat(0xe0651c), yellow: mat(0xd9a520), rail: mat(0xd2a21e, .5, .2), rack: mat(0x44484b), leaf: mat(0x4c8a36), white: mat(0xdedad0), glass: new THREE.MeshStandardMaterial({ color: 0x8fb0b8, transparent: true, opacity: .15, roughness: .1 }), glow: mat(0xffc46a, 1, 0, 3), red: mat(0xff2a16, 1, 0, 3), led: mat(0x46ff7a, 1, 0, 4) };
+export function box(sx: number, sy: number, sz: number, m: THREE.Material, x = 0, y = 0, z = 0) { const o = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), m); o.position.set(x, y, z); return o; }
+export function cyl(r: number, h: number, m: THREE.Material, axis: 'x' | 'y' | 'z' = 'z', seg = 24, r2 = r) { const g = new THREE.CylinderGeometry(r2, r, h, seg); if (axis === 'z') g.rotateX(Math.PI / 2); if (axis === 'x') g.rotateZ(-Math.PI / 2); return new THREE.Mesh(g, m); }
+export function between(a: THREE.Vector3, b: THREE.Vector3, r: number, m: THREE.Material, seg = 12) { const d = b.clone().sub(a), o = cyl(r, d.length(), m, 'z', seg); o.position.copy(a).add(b).multiplyScalar(.5); o.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), d.normalize()); return o; }
